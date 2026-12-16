@@ -1,7 +1,7 @@
 {
  "meta": {
   "fecha_boletin": "15/12/26",
-  "generado": "2026-12-16 10:17",
+  "generado": "2026-12-16 16:31",
   "tasa_libre_riesgo": 0.025,
   "nota_tasa": "Tipo BCE. Revisar periodicamente.",
   "fuente": "Eurex · IV y spot implícitos calculados"
@@ -36,9 +36,9 @@
    "call_wall": 25000.0,
    "put_wall": 25000.0,
    "zero_gamma": 25896.148592325524,
-   "gex_total": -100457528018.647,
-   "gex_call": 182220196507.49326,
-   "gex_put": -282677724526.14026,
+   "gex_total": -100457528018.64696,
+   "gex_call": 182220196507.49338,
+   "gex_put": -282677724526.1403,
    "regime": "NEGATIVO",
    "multiplicador": 5
   }
@@ -50,9 +50,9 @@
     "call_wall": 25000.0,
     "put_wall": 25000.0,
     "zero_gamma": 25680.13558318211,
-    "gex_total": -50401041108.56137,
-    "gex_call": 118936175713.87146,
-    "gex_put": -169337216822.4328,
+    "gex_total": -50401041108.56131,
+    "gex_call": 118936175713.87155,
+    "gex_put": -169337216822.43283,
     "regime": "NEGATIVO",
     "multiplicador": 5
    },
@@ -61,9 +61,9 @@
     "call_wall": 25500.0,
     "put_wall": 25700.0,
     "zero_gamma": 26540.072531133104,
-    "gex_total": -8004727212.976851,
+    "gex_total": -8004727212.976852,
     "gex_call": 2364200833.1193433,
-    "gex_put": -10368928046.096195,
+    "gex_put": -10368928046.096197,
     "regime": "NEGATIVO",
     "multiplicador": 5
    },
@@ -74,7 +74,7 @@
     "zero_gamma": 26840.510527947332,
     "gex_total": -5767658629.46371,
     "gex_call": 1777579038.263567,
-    "gex_put": -7545237667.727276,
+    "gex_put": -7545237667.727278,
     "regime": "NEGATIVO",
     "multiplicador": 5
    },
@@ -129,7 +129,7 @@
     "zero_gamma": 26606.68264262459,
     "gex_total": -17619512086.01663,
     "gex_call": 26408894662.88159,
-    "gex_put": -44028406748.89822,
+    "gex_put": -44028406748.898224,
     "regime": "NEGATIVO",
     "multiplicador": 5
    },
@@ -160,7 +160,7 @@
     "call_wall": 30000.0,
     "put_wall": 26500.0,
     "zero_gamma": null,
-    "gex_total": -2627901697.946839,
+    "gex_total": -2627901697.9468384,
     "gex_call": 1995908880.7458491,
     "gex_put": -4623810578.692688,
     "regime": "NEGATIVO",
@@ -193,7 +193,7 @@
     "call_wall": 26600.0,
     "put_wall": 21000.0,
     "zero_gamma": 22312.20607624966,
-    "gex_total": 7693527.768889525,
+    "gex_total": 7693527.768889523,
     "gex_call": 25559307.714973446,
     "gex_put": -17865779.94608392,
     "regime": "POSITIVO",
@@ -13889,9 +13889,9 @@
    "call_wall": 25000.0,
    "put_wall": 25500.0,
    "zero_delta": 25632.03804349171,
-   "dex_total": -8513931551.477181,
+   "dex_total": -8513931551.47718,
    "dex_call": 10712366129.873781,
-   "dex_put": -19226297681.350964,
+   "dex_put": -19226297681.35096,
    "regime": "SHORT"
   }
  },
@@ -13902,9 +13902,9 @@
     "call_wall": 25000.0,
     "put_wall": 25500.0,
     "zero_delta": 25341.291605528226,
-    "dex_total": -1931033683.0134945,
-    "dex_call": 5334257466.524978,
-    "dex_put": -7265291149.538471,
+    "dex_total": -1931033683.0134926,
+    "dex_call": 5334257466.524979,
+    "dex_put": -7265291149.53847,
     "regime": "SHORT"
    },
    "23-Dic-26 (W)": {
@@ -14002,7 +14002,7 @@
     "call_wall": 22000.0,
     "put_wall": 26500.0,
     "zero_delta": 27319.957104193676,
-    "dex_total": -518338817.04514194,
+    "dex_total": -518338817.0451419,
     "dex_call": 445137025.058473,
     "dex_put": -963475842.103615,
     "regime": "SHORT"
