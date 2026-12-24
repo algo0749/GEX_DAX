@@ -1,7 +1,7 @@
 {
  "meta": {
   "fecha_boletin": "23/12/26",
-  "generado": "2026-12-24 02:43",
+  "generado": "2026-12-24 13:00",
   "tasa_libre_riesgo": 0.025,
   "nota_tasa": "Tipo BCE. Revisar periodicamente.",
   "fuente": "Eurex · IV y spot implícitos calculados"
